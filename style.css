@@ -110,6 +110,15 @@ nav a:hover{opacity:1;color:var(--gold)}
 .tab.active,.tab:hover{background:var(--gold);color:var(--bg)}
 .menu-wrap{display:grid;grid-template-columns:.8fr 1.3fr;gap:3rem;align-items:center;text-align:start}
 .dish-menu{width:min(420px,100%);animation:float 6s ease-in-out infinite}
+.steam{position:absolute;left:14%;right:14%;top:-6%;height:40%;z-index:3;pointer-events:none}
+.steam i{position:absolute;bottom:0;width:24%;height:80%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.38),rgba(255,255,255,.14) 55%,transparent 74%);filter:blur(9px);opacity:0;animation:steam 5.2s ease-in infinite}
+.steam i:nth-child(1){left:2%;animation-delay:0s}
+.steam i:nth-child(2){left:22%;animation-delay:1.6s;animation-duration:5.8s}
+.steam i:nth-child(3){left:40%;animation-delay:3.1s}
+.steam i:nth-child(4){left:58%;animation-delay:.8s;animation-duration:6.2s}
+.steam i:nth-child(5){left:74%;animation-delay:2.4s;animation-duration:5.5s}
+@keyframes steam{0%{transform:translate(0,45%) scale(.5);opacity:0}20%{opacity:.85}55%{transform:translate(9%,-25%) scale(1.15);opacity:.5}100%{transform:translate(-10%,-110%) scale(1.8);opacity:0}}
+@media(prefers-reduced-motion:reduce){.steam{display:none}}
 @keyframes float{50%{transform:translateY(-14px) rotate(2deg)}}
 .tab-panel{display:none}
 .tab-panel.active{display:grid;animation:fadeUp .6s both}
